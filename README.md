@@ -1,2 +1,2 @@
 # King-ride
-KING RIDE – Online Bike, Car, Courier and Cargo Booking Service in Rawalpindi and Islamabad.
+KING RIDE – Online Bike, ac Car,cng Raksha,mini, priumium,Service in Rawalpindi and Islamabad.
