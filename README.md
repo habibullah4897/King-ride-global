@@ -13,18 +13,4 @@ Services
 - CNG Rickshaw
 - Courier Delivery
 
-Launch Countries
-
-- Pakistan (PK)
-- United Arab Emirates (AE) — Planned
-
-Languages
-
-- English
-- Urdu
-
-Official Branding
-
-Black & Golden Yellow
-
-KING RIDE GLOBAL — Ride Smart, Travel Safe.
+KING RIDE Global – Online Bike, Premium AC Car, Mini Car and Courier Booking Service. Launching first in Pakistan, other countries coming soon.
